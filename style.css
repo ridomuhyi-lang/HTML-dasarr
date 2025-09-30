@@ -1,0 +1,64 @@
+/* Reset dasar */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background: #f9fafb;
+    color: #111827;
+}
+
+/* Judul utama */
+h1 {
+    color: #16a34a;
+    text-align: center;
+}
+
+/* Section title dengan border-left */
+.section-title {
+    padding-left: 10px;
+    border-left: 4px solid #22c55e;
+    margin-bottom: 10px;
+}
+
+/* Box seragam */
+.box {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+/* Foto umum */
+.photo {
+    max-width: 200px;
+    border-radius: 12px;
+}
+
+/* Foto avatar bulat */
+.avatar {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #e5e7eb;
+    display: block;
+    margin: 10px auto;
+}
+
+/* Link */
+a {
+    color: #2563eb;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #dc2626;
+    text-decoration: underline;
+}
+/* ===== Logo ===== */
+.logo {
+  width: 120px;
+  display: block;
+  margin: 0 auto 10px;
+}
